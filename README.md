@@ -48,3 +48,16 @@ The package without the `markdown` extra only depends on `pygments`.
 
 ttypage was written for the [WalT project](https://walt-project.liglab.fr)
 (`walt help show` command, and its trackexec replay tool).
+
+
+## Development
+
+```
+git clone https://github.com/drakkar-lig/ttypage.git
+cd ttypage
+python3 -m venv .venv
+.venv/bin/pip install -e .
+```
+
+Contributions are welcome: open an issue or a pull request on
+https://github.com/drakkar-lig/ttypage.
